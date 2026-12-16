@@ -17,3 +17,5 @@
 > Learning vs doing.
 
 > Knowledge vs judgement.
+
+> 翻譯成中文
