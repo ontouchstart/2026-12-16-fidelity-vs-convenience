@@ -1,0 +1,2 @@
+h:;cat Makefile
+a:;nix run . -- cli -hf ggml-org/gemma-4-12B-it-GGUF:Q8_0 --reasoning on --reasoning-effort max  
